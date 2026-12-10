@@ -1,8 +1,8 @@
 {
-  "version": "2.1.43",
-  "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.43/PeqqaSetup.exe",
-  "update_url_troll": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.43/PeqqaSetup.exe",
-  "changelog": "\n- Phiên bản 42 Fix lỗi HDDT \nCó cập nhật cứ yes, đừng thắc mắc",
+  "version": "2.1.44",
+  "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.44/PeqqaSetup.exe",
+  "update_url_troll": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.44/PeqqaSetup.exe",
+  "changelog": "\n- Thêm chức năng Tra cứu MST TMĐT \nDùng DVC tra cứu các tờ khai của TDT sẽ không tải được, vui lòng lên web TDT tải hoặc đợi fix \nTự động tải XML hằng ngày và lưu hóa đơn XML trên máy chủ không giới hạn, ai cần ib \nCó cập nhật cứ yes, đừng thắc mắc",
   "api_invoice": "https://hoadondientu.gdt.gov.vn/api/query/invoices",
   "api_xml": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-xml",
   "api_excel_purchase": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel-sold",
