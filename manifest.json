@@ -1,6 +1,6 @@
 {
-  "version": "2.1.45",
-  "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.45/PeqqaSetup.exe",
+  "version": "2.1.46",
+  "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.46/PeqqaSetup.exe",
   "sha256": "f3c1da764bc017ed73c2c186695f28807cf1ac77282bf5ad537cc70efa823ae0",
   "changelog": "\n Chẳng có gì cả, chỉ là update mà thôi",
   "api_invoice": "https://hoadondientu.gdt.gov.vn/api/query/invoices",
