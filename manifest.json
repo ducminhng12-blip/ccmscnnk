@@ -1,7 +1,7 @@
 {
   "version": "2.1.46",
   "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.46/PeqqaSetup.exe",
-  "sha256": "047aa287cafe93eede22e0075aae2a49ca5efa0ac2c24fc848de1754c3778c0c",
+  "sha256": "c97e4e6cec775d77ec205e428a8ca87d67506f731cb88197c62718c1c0c5d74c",
   "changelog": "\n Chẳng có gì cả, chỉ là update mà thôi",
   "api_invoice": "https://hoadondientu.gdt.gov.vn/api/query/invoices",
   "api_xml": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-xml",
