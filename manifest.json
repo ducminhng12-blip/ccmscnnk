@@ -5,6 +5,6 @@
   "changelog": "\n Chẳng có gì cả, chỉ là update mà thôi",
   "api_invoice": "https://hoadondientu.gdt.gov.vn/api/query/invoices",
   "api_xml": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-xml",
-  "api_excel_purchase": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel-sold",
-  "api_excel_sold": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel"
+  "api_excel_purchase": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel",
+  "api_excel_sold": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel-sold"
 }
