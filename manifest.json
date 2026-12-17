@@ -1,7 +1,7 @@
 {
   "version": "2.1.47",
   "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.47/PeqqaSetup.exe",
-  "sha256": "c97e4e6cec775d77ec205e428a8ca87d67506f731cb88197c62718c1c0c5d74c",
+  "sha256": "eedc3467eef2a4980f10505206b92172d90baef0168ca47f6eba2b1fd13d55b6",
   "changelog": "\n giảm lỗi 429 từ thuế",
   "api_invoice": "https://hoadondientu.gdt.gov.vn/api/query/invoices",
   "api_xml": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-xml",
