@@ -1,8 +1,8 @@
 {
-  "version": "2.1.47",
-  "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.47/PeqqaSetup.exe",
-  "sha256": "eedc3467eef2a4980f10505206b92172d90baef0168ca47f6eba2b1fd13d55b6",
-  "changelog": "\n giảm lỗi 429 từ thuế",
+  "version": "2.1.48",
+  "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.48/PeqqaSetup.exe",
+  "sha256": "05bab27fc0dbd5ac926dbf40337216c5b7755980a20884cbc56e0c01fa82c2b6",
+  "changelog": "\n Fix lỗi thời gian PDF Trống đồng\n Thêm vài nhà mạng vào PDF gốc \n Thêm các mẫu file sao kê đọc \n Gói miễn phí tải XML vô hạn MST ",
   "api_invoice": "https://hoadondientu.gdt.gov.vn/api/query/invoices",
   "api_xml": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-xml",
   "api_excel_purchase": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel",
