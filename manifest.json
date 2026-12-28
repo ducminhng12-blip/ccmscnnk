@@ -1,10 +1,14 @@
 {
-  "version": "2.1.48",
-  "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.48/PeqqaSetup.exe",
-  "sha256": "05bab27fc0dbd5ac926dbf40337216c5b7755980a20884cbc56e0c01fa82c2b6",
-  "changelog": "\n Fix lỗi thời gian PDF Trống đồng\n Thêm vài nhà mạng vào PDF gốc \n Thêm các mẫu file sao kê đọc \n Gói miễn phí tải XML vô hạn MST ",
+  "version": "2.1.49",
+  "min_supported_version": "2.1.48",
+  "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.49/PeqqaSetup.exe",
+  "sha256": "69db96cd791e9b666cac42db91300e706d3c31941ee799fed4ff6925a485606b",
+  "changelog": "Fix lỗi Gộp bảng kê excel\nThêm vài nhà cung cấp PDF gốc.",
+  "issued_at": 1798465633,
+  "key_id": "upd-2026-v1",
   "api_invoice": "https://hoadondientu.gdt.gov.vn/api/query/invoices",
   "api_xml": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-xml",
   "api_excel_purchase": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel",
-  "api_excel_sold": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel-sold"
+  "api_excel_sold": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel-sold",
+  "manifest_sig": "u-DkIhVz4kzRMLhBiD85ZVyzR82EVIWlZpJ7rKGH2Sd6-4jEkhn6hMxxbfmj9LrYDQhIS9p4-UX3hCeBvhWOBA"
 }
