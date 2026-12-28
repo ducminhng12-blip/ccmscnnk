@@ -2,7 +2,7 @@
   "version": "2.1.49",
   "min_supported_version": "2.1.48",
   "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.49/PeqqaSetup.exe",
-  "sha256": "69db96cd791e9b666cac42db91300e706d3c31941ee799fed4ff6925a485606b",
+  "sha256": "723f9a4f01548c9799f4e5e4e94733d6071e8d9d5e1b620585e9ad4de34a82bd",
   "changelog": "Fix lỗi Gộp bảng kê excel\nThêm vài nhà cung cấp PDF gốc.",
   "issued_at": 1798465633,
   "key_id": "upd-2026-v1",
