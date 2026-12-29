@@ -4,11 +4,11 @@
   "update_url": "https://github.com/ducminhng12-blip/ccmscnnk/releases/download/2.1.49/PeqqaSetup.exe",
   "sha256": "723f9a4f01548c9799f4e5e4e94733d6071e8d9d5e1b620585e9ad4de34a82bd",
   "changelog": "Fix lỗi Gộp bảng kê excel\nThêm vài nhà cung cấp PDF gốc.",
-  "issued_at": 1798465633,
+  "issued_at": 1798515358,
   "key_id": "upd-2026-v1",
   "api_invoice": "https://hoadondientu.gdt.gov.vn/api/query/invoices",
   "api_xml": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-xml",
   "api_excel_purchase": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel",
   "api_excel_sold": "https://hoadondientu.gdt.gov.vn/api/query/invoices/export-excel-sold",
-  "manifest_sig": "u-DkIhVz4kzRMLhBiD85ZVyzR82EVIWlZpJ7rKGH2Sd6-4jEkhn6hMxxbfmj9LrYDQhIS9p4-UX3hCeBvhWOBA"
+  "manifest_sig": "bgB7sFpRMXl9oUPm8GtH_FO-9X7NB1JlYZVX8g3GIJ7dzEveEmXa-ClX0DoeEO7M4BUnGIkvJe8Xc5oDi1BeBA"
 }
